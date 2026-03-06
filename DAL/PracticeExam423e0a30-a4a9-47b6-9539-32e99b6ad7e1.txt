@@ -1,0 +1,26 @@
+=============================================
+  Practice Exam Results
+  Subject : C# Programming
+  Date    : 2026-03-06 22:01:13
+=============================================
+
+Q: C# is an object-oriented language.
+  Your answer(s)    : The Question Id is : 1 , and the answer is : True 
+  Correct answer(s) : The Question Id is : 1 , and the answer is : True 
+  Result 	: Correct (2 marks)
+
+Q: Which keyword defines an abstract class?
+  Your answer(s)    : The Question Id is : 2 , and the answer is : abstract 
+  Correct answer(s) : The Question Id is : 2 , and the answer is : abstract 
+  Result 	: Correct (3 marks)
+
+Q: Which are value types in C#?
+  Your answer(s)    : The Question Id is : 1 , and the answer is : int The Question Id is : 3 , and the answer is : struct 
+  Correct answer(s) : The Question Id is : 1 , and the answer is : int The Question Id is : 3 , and the answer is : struct 
+  Result 	: Correct (4 marks)
+
+=============================================
+  Final Score : 9 / 9
+  Percentage  : 100.0%
+=============================================
+
